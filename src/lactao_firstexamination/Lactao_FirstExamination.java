@@ -1,6 +1,5 @@
 package lactao_firstexamination;
 
-import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Lactao_FirstExamination {
